@@ -8,3 +8,12 @@ This script is written and maintained by [Bernhard Rieder](http://rieder.polsys.
 
 ### Installation
 
+You do not have to install this software to use it. There is a running version [here](https://tools.digitalmethods.net/netvizz/tumblr/). But if you want your own installation:
+
+This script requires a web server (tested: Apache) with PHP installed (tested: 5.3 and 5.4). The basic steps to install the script are: 
+- download all the files and move them to a publicly accessible directory in your server environment (e.g. http://yourserver.com/tumblrtool/);
+- create a directory named "data" and make sure that the script has the permissions to write to it;
+- register your script with Tumblr to get an API key (http://www.tumblr.com/oauth/apps)
+- copy the API into conf_example.php and rename it to conf.php;
+
+If this does not work, please contact your institution's tech support for help and not the author.
