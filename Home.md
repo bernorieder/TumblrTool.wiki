@@ -14,6 +14,6 @@ This script requires a web server (tested: Apache on Linux) with PHP installed (
 - download all the files and move them to a publicly accessible directory in your server environment (e.g. http://yourserver.com/tumblrtool/);
 - create a directory named "data" in the same place and make sure that the script has the permissions to write to it;
 - register your script with Tumblr to get an API key (http://www.tumblr.com/oauth/apps)
-- copy the API into conf_example.php and rename it to conf.php;
+- copy the API key into conf_example.php and rename it to conf.php;
 
 If this does not work, please contact your institution's tech support for help and not the author.
